@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Proyecto.AccesoDatos/Proyecto.AccesoDatos.csproj" />
+  <Project Path="Proyecto.Entidades/Proyecto.Entidades.csproj" />
+  <Project Path="Proyecto.Negocio/Proyecto.Negocio.csproj" />
+  <Project Path="Proyecto1.RicardoVagaAlfaro/Proyecto1.RicardoVagaAlfaro.csproj" />
+</Solution>
